@@ -22,7 +22,7 @@
 
 <body>
   <!--=================ENCABEZADO DE LA PAGINA===========================-->
-<Header class="header-techIY"></header>
+<Header class="header-AlbaStuidio">
   <div class="container header-inicio">
     <a href="#inicio" class="logo.png">
       <img src="img/logoalba.png" alt="Alba Studio">
@@ -30,13 +30,13 @@
     </a>
 
   <nav class="nav-AlbaStudio">
-    </ul>
+    <ul>
 
           <li><a href="#inicio">Inicio</a></li>
-          <li><a href="#servicios">Servicios</a></li>
-          <li><a href="#about">About</a></li>
+          <li><a href="#productos">productos</a></li>
+          <li><a href="#opiniones">Opiniones</a></li>
           <li><a href="#contacto">Contacto</a></li>
-    </ul>
+    </ul>   
 
   <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero saber acerca de las clases de Barre.')">
           <i data-lucide="message-circle"></i> Enviar mensaje
@@ -56,7 +56,7 @@
 <main>
 
  <!--=================SECCIÓN DEL HERO===========================-->
- <section class="intro" aria-labelledby="intro-title">
+ <section class="intro" aria-labelledby="intro-title" id="inicio">
       <p class="intro-eyebrow">BIENVENIDA A ALBA STUDIO</p>
       <h1 class="intro-title" id="intro-title">TU ESPACIO.<br><span>TU MOMENTO.</span></h1>
       <p class="intro-description">Clases de pilates y barre en un ambiente tranquilo, amigable y sin juicios, con atención personal para cada mujer.</p>
@@ -70,7 +70,7 @@
 
 
       <!-- VIDEO -->
-      <article class="media-card media-cardvideo" data-video-card>
+      <article class="media-card media-card-video" data-video-card>
         <!-- Sustituye el archivo de video por el tuyo. Se recomienda MP4  -->
         <video
           class="media-card media-card-video"
@@ -198,7 +198,7 @@
               <h3>Clases Personalizadas</h3>
               <p class="price">$599 MXN</p>
               <p class="description">Atención personal para que cada mujer avance a su ritmo.</p>
-              <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver más<samp></samp></button>
+              <button type="button" class="btn card" onclick="openModal('modal-personalizadas')">Ver más<samp></samp></button>
             </div>
           </article>
 
@@ -212,7 +212,7 @@
               <h3>Pilates Reformer</h3>
               <p class="price">$549 MXN</p>
               <p class="description">Control, fuerza y postura con atención personal.</p>
-              <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver más<samp></samp></button>
+              <button type="button" class="btn card" onclick="openModal('modal-reformer')">Ver más<samp></samp></button>
             </div>
           </article>
 
@@ -226,7 +226,7 @@
               <h3>Clase Muestra</h3>
               <p class="price">$149 MXN</p>
               <p class="description">Conoce el estudio y prueba tu primera clase sin compromiso.</p>
-              <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver más<samp></samp></button>
+              <button type="button" class="btn card" onclick="openModal('modal-muestra')">Ver más<samp></samp></button>
             </div>
           </article>
 
@@ -240,7 +240,7 @@
               <h3>Paquete de 8 Clases</h3>
               <p class="price">$1,999 MXN</p>
               <p class="description">Más clases, mejor precio y constancia a tu ritmo.</p>
-              <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver más<samp></samp></button>
+              <button type="button" class="btn card" onclick="openModal('modal-paquete')">Ver más<samp></samp></button>
             </div>
           </article>
 
@@ -296,7 +296,7 @@
 
 <!--TESTIMONIOS, HISTORIAS, OPINIONES, RESEÑAS, ETC. -->
 
-<section class="testimonials">
+<section id="opiniones" class="testimonials">
       <div class="container">
         <div class="section-heading reveal">
           <p class="eyebrow">Historias reales</p>
@@ -411,26 +411,116 @@
   </div>
 
   <!-- MODAL PARA LA TARJETA 2. -->
-  <div id="modal-barre" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-barre-title">
+<div id="modal-barre" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-barre-title">
     <div class="modal-panel">
       <div class="modal-image">
-        <img src="img/barre2.2.jpg" alt="Mujeres haciendo barre con la barra de ballet.">
-        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-')"><i data-lucide="x"></i></button>
+        <img src="img/barre2.2.jpg" alt="Instructora corrigiendo la postura de una alumna.">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-barre')"><i data-lucide="x"></i></button>
       </div>
       <div class="modal-body">
-        <h2 id="modal-barre-titlee">Barre</h2>
+        <h2 id="modal-barre-title">Barre</h2>
         <p class="price">$349 MXN</p>
         <p>Una clase que mezcla ballet, pilates y fuerza para tonificar y definir tu cuerpo con movimientos suaves y precisos.</p>
         <h3>Personalízalo con:</h3>
         <ul>
           <li>Clase de 50 minutos</li>
           <li>Uso de barra y mancuernas ligeras</li>
-          <li>Corrección de técnican</li>
+          <li>Corrección de técnica</li>
         </ul>
         <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero reservar una clase de Barre en Alba Studio')">Pedir por WhatsApp</button>
       </div>
     </div>
   </div>
+
+  <!-- MODAL PARA LA TARJETA 3. -->
+  <div id="modal-personalizadas" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-personalizadas-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/barre3.jpg" alt="Instructora corrigiendo la postura de una alumna.">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-personalizadas')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-personalizadas-title">Clases Personalizadas</h2>
+        <p class="price">$599 MXN</p>
+        <p>Una clase pensada solo para ti, con atención en cada detalle para que avances a tu ritmo y con confianza.</p>
+        <h3>Personalízalo con:</h3>
+        <ul>
+          <li>Clase privada de 50 minutos</li>
+          <li>Plan según tus objetivos</li>
+          <li>Corrección de técnica en cada ejercici</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero reservar una clase de Barre en Alba Studio')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+<!-- MODAL PARA LA TARJETA 4. -->
+  <div id="modal-reformer" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-reformer-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/barre4.jpg" alt="Mujer haciendo pilates en reformer.">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-reformer')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-reformer-title">Pilates Reformer</h2>
+        <p class="price">$549 MXN</p>
+        <p>Trabaja control, fuerza y postura con la ayuda de la máquina reformer y la guía de tu instructora.</p>
+        <h3>Personalízalo con:</h3>
+        <ul>
+          <li>Clase de 50 minutos</li>
+          <li>Grupo muy reducido </li>
+          <li>Guía personal en cada movimiento</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero reservar una clase de Barre en Alba Studio')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- MODAL PARA LA TARJETA 5. -->
+  <div id="modal-muestra" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-muestra-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/barre5.jpg" alt="Mujer sonriendo en su primera clase.">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-muestra')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-muestra-title">Barre</h2>
+        <p class="price">$149 MXN</p>
+        <p>Conoce el estudio y prueba tu primera clase sin compromiso, en un ambiente amigable donde nadie te juzga.</p>
+        <h3>Personalízalo con:</h3>
+        <ul>
+          <li>Clase de 50 minutos</li>
+          <li>Recorrido por el estudio</li>
+          <li>Orientación para elegir tu clase ideal</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero reservar una clase de Barre en Alba Studio')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL PARA LA TARJETA 6. -->
+  <div id="modal-paquete" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-paquete-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/barre6.jpg" alt="Tapetes de pilates ordenados en un estudio tranquilo.">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-paquete')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-paquete-title">Paquete de 8 Clases</h2>
+        <p class="price">$1,999 MXN</p>
+        <p>Más clases a mejor precio para que seas constante y hagas de tu momento de calma un hábito.</p>
+        <h3>Personalízalo con:</h3>
+        <ul>
+          <li>Clase de 50 minutos</li>
+          <li>Vigencia de 30 día</li>
+          <li>Reserva tu horario favorito</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero reservar una clase de Barre en Alba Studio')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
 
   <script src="js/script.js"></script>
 
